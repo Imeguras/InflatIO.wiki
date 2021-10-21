@@ -10,7 +10,7 @@ _A wiki for lurker developers and foreign users_
 ### Introduction
 ---
 
-InflatIO is a software environment that enables users to see how certain products, commodities or services value variates over time, this hopefully will allow to see patterns after for example a policy change. As of 15-10-2021 its heavily focused on Portuguese Franchises as this provides an easy target for scrapping scripts.
+InflatIO is a software environment that enables users to see how certain products, commodities or services value variates over time. This hopefully will allow to see patterns after for example a policy change. As of 15-10-2021 its heavily focused on Portuguese Franchises as this provides an easy target for scrapping scripts.
 
 ### For users 
 ---
